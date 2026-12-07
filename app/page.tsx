@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import CityList from "@/components/CityList";
 import JsonLd from "@/components/JsonLd";
@@ -13,14 +13,14 @@ import { faqHome } from "@/data/faq";
 export const metadata: Metadata = {
   title: `Adoucisseur d'eau Haute-Savoie (74) — Installation, entretien, dépannage`,
   description:
-    `Adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH à Annecy, Annemasse, Thonon, Chamonix. Installation, entretien et dépannage par des experts. Devis gratuit sous 24h.`,
+    `Adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH à Annecy, Annemasse, Thonon, Chamonix. Comparez jusqu'à 3 devis gratuits d'installateurs de votre secteur.`,
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: `Adoucisseur d'eau Haute-Savoie (74) — Installation, entretien, dépannage`,
     description:
-      `Adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH à Annecy, Annemasse, Thonon, Chamonix. Devis gratuit sous 24h.`,
+      `Adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH à Annecy, Annemasse, Thonon, Chamonix. Jusqu'à 3 devis gratuits.`,
     url: siteConfig.domain,
     type: "website",
     locale: "fr_FR",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `Adoucisseur d'eau Haute-Savoie (74) — Installation, entretien, dépannage`,
-    description: `Adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH. Installation, entretien, dépannage. Devis gratuit sous 24h.`,
+    description: `Adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH. Installation, entretien, dépannage. Comparez jusqu'à 3 devis gratuits.`,
   },
 };
 
@@ -91,8 +91,8 @@ export default function Home() {
                 <span className="text-primary-200">Protégez votre installation</span>
               </h1>
               <p className="text-xl md:text-2xl text-primary-100 mb-8 leading-relaxed">
-                Installation, entretien et dépannage d'adoucisseurs d'eau dans tout le département
-                de la {departementConfig.departementName}. Devis gratuit et intervention rapide.
+                Installation, entretien ou dépannage d'adoucisseur d'eau en {departementConfig.departementName} :
+                comparez gratuitement jusqu'à 3 devis de professionnels de votre secteur.
               </p>
               <div className="flex flex-wrap gap-4 mb-8">
                 <div className="flex items-center gap-2">
@@ -125,7 +125,7 @@ export default function Home() {
                       d="M5 13l4 4L19 7"
                     />
                   </svg>
-                  <span>Intervention rapide</span>
+                  <span>Jusqu'à 3 devis</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <svg
@@ -141,31 +141,22 @@ export default function Home() {
                       d="M5 13l4 4L19 7"
                     />
                   </svg>
-                  <span>Professionnels certifiés</span>
+                  <span>Sans engagement</span>
                 </div>
               </div>
             </div>
             <div className="bg-white rounded-lg shadow-2xl p-6 md:p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-1">
-                Devis gratuit sous 24h
+                Demandez votre devis gratuit
               </h2>
               <p className="text-gray-500 text-sm mb-5">
-                3 champs, 30 secondes — on vous rappelle rapidement.
+                Comparez gratuitement jusqu'à 3 devis de professionnels de la Haute-Savoie, sans engagement.
               </p>
-              <LeadForm compact />
-              <div className="mt-4 flex items-center gap-3">
-                <div className="flex-1 border-t border-gray-200" />
-                <span className="text-sm text-gray-400">ou</span>
-                <div className="flex-1 border-t border-gray-200" />
-              </div>
               <a
-                href={`tel:${siteConfig.contact.phone.replace(/\s/g, "")}`}
-                className="mt-4 flex items-center justify-center gap-2 w-full border-2 border-primary-600 text-primary-600 font-semibold px-4 py-3 rounded-lg hover:bg-primary-50 transition"
+                href="#devis"
+                className="block w-full text-center bg-primary-600 text-white px-6 py-3 rounded-lg hover:bg-primary-700 transition font-medium"
               >
-                <svg className="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                </svg>
-                Appeler le {siteConfig.contact.phone}
+                Démarrer ma demande de devis
               </a>
             </div>
           </div>
@@ -290,7 +281,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">Mise en place express</h3>
               <p className="text-gray-600">
-                En quelques heures, nos techniciens qualifiés installent votre système et le paramètrent selon vos besoins spécifiques.
+                En quelques heures, un installateur de votre secteur pose le système et le paramètre selon vos besoins spécifiques.
               </p>
             </div>
 
@@ -310,9 +301,9 @@ export default function Home() {
                   />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Suivi et maintenance garantis</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Suivi et maintenance</h3>
               <p className="text-gray-600">
-                Bénéficiez d'un accompagnement sur la durée avec nos formules de maintenance préventive et notre assistance technique.
+                Les installateurs proposent un SAV et des contrats de maintenance préventive pour garantir le bon fonctionnement sur la durée.
               </p>
             </div>
           </div>
@@ -323,10 +314,10 @@ export default function Home() {
       <Section className="bg-gray-50 py-16">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-4">
-            Notre expertise à votre service
+            Installation, entretien, dépannage
           </h2>
           <p className="text-center text-gray-600 mb-12 text-lg max-w-2xl mx-auto">
-            De l'installation initiale au dépannage urgent, nous couvrons l'ensemble du cycle de vie de votre équipement
+            De l'installation au dépannage, comparez les devis de professionnels pour chaque étape de la vie de votre équipement
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Link
@@ -367,7 +358,7 @@ export default function Home() {
                 Dépannage
               </h3>
               <p className="text-gray-600 mb-4">
-                Diagnostics et réparations express en cas de panne ou dysfonctionnement
+                Trouvez un professionnel pour diagnostiquer et réparer votre adoucisseur en cas de panne
               </p>
               <span className="text-primary-600 font-medium group-hover:underline">
                 En savoir plus →
@@ -451,7 +442,7 @@ export default function Home() {
                 Guides pratiques
               </h3>
               <p className="text-gray-600 text-sm">
-                Comment choisir, entretenir, optimiser votre adoucisseur — tous nos conseils d'experts pour la Haute-Savoie.
+                Comment choisir, entretenir, optimiser votre adoucisseur — tous nos conseils pratiques pour la Haute-Savoie.
               </p>
               <span className="text-primary-600 font-medium text-sm mt-3 block group-hover:underline">Lire les guides →</span>
             </Link>
@@ -463,10 +454,10 @@ export default function Home() {
       <Section className="bg-gray-50 py-16">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-4">
-            Présents partout en {departementConfig.departementName}
+            Devis d'adoucisseur partout en {departementConfig.departementName}
           </h2>
           <p className="text-center text-gray-600 mb-12 text-lg max-w-2xl mx-auto">
-            Nos techniciens partenaires couvrent l'intégralité du département pour vos projets d'adoucissement
+            Des installateurs de votre secteur dans les principales villes de la {departementConfig.departementName}
           </p>
           <CityList />
           <div className="text-center mt-8">
@@ -522,19 +513,21 @@ export default function Home() {
       </Section>
 
       {/* CTA Final Section */}
+      <div id="devis" className="scroll-mt-20">
       <Section className="bg-gradient-to-r from-primary-600 to-primary-700 text-white py-16">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Prêt à installer votre adoucisseur d'eau ?
           </h2>
           <p className="text-xl text-primary-100 mb-8">
-            Obtenez un devis gratuit et personnalisé en quelques minutes
+            Comparez jusqu'à 3 devis gratuits de professionnels de la Haute-Savoie en quelques minutes
           </p>
-          <div className="bg-white rounded-lg shadow-2xl p-8 max-w-2xl mx-auto">
-            <LeadForm />
+          <div className="bg-white rounded-lg shadow-2xl p-8 max-w-2xl mx-auto text-left">
+            <DevisWidget refererCode="accueil" />
           </div>
         </div>
       </Section>
+      </div>
     </>
   );
 }

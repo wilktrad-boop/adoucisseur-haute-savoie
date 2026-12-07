@@ -71,7 +71,6 @@ const organizationSchema = {
   "@type": "HomeAndConstructionBusiness",
   name: siteConfig.name,
   url: siteConfig.domain,
-  telephone: siteConfig.contact.phone,
   email: siteConfig.contact.email,
   address: {
     "@type": "PostalAddress",

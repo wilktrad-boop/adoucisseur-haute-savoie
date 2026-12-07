@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Guides adoucisseur d'eau en ${departementConfig.departementName} — Choix, entretien, économies`,
     description:
-      `${guides.length} guides pratiques sur l'adoucisseur d'eau en ${departementConfig.departementName} : choix, entretien, sel, économies. Conseils d'experts adaptés à l'eau très dure du 74.`,
+      `${guides.length} guides pratiques sur l'adoucisseur d'eau en ${departementConfig.departementName} : choix, entretien, sel, économies. Conseils pratiques adaptés à l'eau très dure du 74.`,
     url: `${siteConfig.domain}/guides`,
     type: "website",
     images: [

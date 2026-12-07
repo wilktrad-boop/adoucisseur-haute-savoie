@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
@@ -64,7 +64,7 @@ const faqItems = [
   {
     question: "Comment mesurer la dureté de l'eau chez moi ?",
     answer:
-      "Vous pouvez mesurer la dureté de votre eau avec un test de dureté (bandelettes ou réactif, disponibles en pharmacie ou en ligne). Vous pouvez aussi contacter votre service des eaux municipal ou consulter les bulletins d'analyse de l'ARS Auvergne-Rhône-Alpes. Notre équipe peut également réaliser un test gratuit lors d'une visite de conseil.",
+      "Vous pouvez mesurer la dureté de votre eau avec un test de dureté (bandelettes ou réactif, disponibles en pharmacie ou en ligne). Vous pouvez aussi contacter votre service des eaux municipal ou consulter les bulletins d'analyse de l'ARS Auvergne-Rhône-Alpes. Un installateur de votre secteur peut aussi mesurer la dureté chez vous avant de dimensionner l'adoucisseur.",
   },
 ];
 
@@ -125,7 +125,7 @@ export default function QualiteEauHauteSavoiePage() {
             Dureté de l'eau par ville en Haute-Savoie
           </h2>
           <p className="text-gray-600 mb-8 text-lg">
-            Ces valeurs sont indicatives et peuvent varier selon les quartiers et les sources d'alimentation. Contactez-nous pour un test gratuit chez vous.
+            Ces valeurs sont indicatives et peuvent varier selon les quartiers et les sources d'alimentation. Demandez à l'installateur une mesure de dureté chez vous.
           </p>
 
           <div className="overflow-x-auto rounded-lg border border-gray-200 shadow-sm">
@@ -317,13 +317,13 @@ export default function QualiteEauHauteSavoiePage() {
       <Section className="bg-primary-600 text-white py-14">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">
-            Votre eau est calcaire — on s'en occupe
+            Votre eau est trop calcaire ?
           </h2>
           <p className="text-primary-100 text-lg mb-8">
-            Devis gratuit sous 24h pour votre adoucisseur en Haute-Savoie. Nos techniciens interviennent sur tout le département.
+            Comparez gratuitement jusqu'à 3 devis d'installateurs d'adoucisseurs de votre secteur, partout en Haute-Savoie.
           </p>
-          <div className="bg-white rounded-lg p-6 md:p-8">
-            <LeadForm />
+          <div className="bg-white rounded-lg p-6 md:p-8 text-left">
+            <DevisWidget refererCode="qualite-eau" />
           </div>
         </div>
       </Section>

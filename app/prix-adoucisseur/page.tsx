@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import RelatedServices from "@/components/RelatedServices";
 import { siteConfig } from "@/config/site";
 import { departementConfig } from "@/config/departement";
@@ -9,14 +9,14 @@ import { departementConfig } from "@/config/departement";
 export const metadata: Metadata = {
   title: `Prix d'un adoucisseur d'eau en ${departementConfig.departementName} - Devis gratuit`,
   description:
-    `Tarifs et prix d'un adoucisseur d'eau en ${departementConfig.departementName}. Devis gratuit pour l'installation, l'entretien et le dépannage. Informations sur les coûts à ${departementConfig.mainCities.slice(0, 4).join(", ")} et tout le département.`,
+    `Prix d'un adoucisseur d'eau en ${departementConfig.departementName} : achat, pose, entretien. Jusqu'à 3 devis gratuits à ${departementConfig.mainCities.slice(0, 3).join(", ")} et tout le 74.`,
   alternates: {
     canonical: "/prix-adoucisseur",
   },
   openGraph: {
     title: `Prix d'un adoucisseur d'eau en ${departementConfig.departementName} - Devis gratuit`,
     description:
-      `Tarifs et prix d'un adoucisseur d'eau en ${departementConfig.departementName}. Devis gratuit et personnalisé.`,
+      `Tarifs et prix d'un adoucisseur d'eau en ${departementConfig.departementName}. Comparez jusqu'à 3 devis gratuits.`,
     url: `${siteConfig.domain}/prix-adoucisseur`,
     type: "website",
     images: [
@@ -46,7 +46,7 @@ export default function PrixPage() {
           L'investissement nécessaire pour équiper votre habitation dépend de multiples critères : superficie à traiter, composition du foyer, taux de minéralisation et gamme de l'appareil retenu. Explorez les fourchettes tarifaires habituelles et recevez une estimation chiffrée adaptée à votre situation en {departementConfig.departementName}.
         </p>
         <p className="text-base text-gray-600 max-w-3xl">
-          Nous réalisons par exemple des{" "}
+          Vous pouvez par exemple demander des{" "}
           <Link href="/villes/la-roche-sur-foron" className="text-primary-600 hover:text-primary-700 font-medium underline">
             devis adoucisseur à La Roche-sur-Foron
           </Link>
@@ -217,11 +217,11 @@ export default function PrixPage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Devis adoucisseur en Haute-Savoie : où établissons-nous des devis ?
+              Devis adoucisseur en Haute-Savoie : le prix selon votre commune
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Nous établissons des devis gratuits pour l'installation d'adoucisseurs d'eau dans
+                Vous pouvez demander des devis gratuits pour l'installation d'un adoucisseur d'eau dans
                 tout le département de la Haute-Savoie. La dureté de l'eau varie selon les
                 communes, ce qui influence le dimensionnement — et donc le prix — de votre appareil :
               </p>
@@ -262,15 +262,14 @@ export default function PrixPage() {
       <Section className="bg-gray-50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">
-            Obtenez un devis gratuit personnalisé
+            Comparez les devis gratuitement
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Remplissez le formulaire ci-dessous pour recevoir un devis gratuit et personnalisé
-            pour votre adoucisseur d'eau en {departementConfig.departementName}. Nous vous contacterons rapidement avec une
-            estimation précise.
+            Remplissez le formulaire ci-dessous pour recevoir jusqu'à 3 devis gratuits de
+            professionnels de la {departementConfig.departementName}, adaptés à votre commune et à votre foyer.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="prix" />
           </div>
         </div>
       </Section>

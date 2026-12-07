@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
@@ -9,16 +9,16 @@ import { siteConfig } from "@/config/site";
 import { departementConfig } from "@/config/departement";
 
 export const metadata: Metadata = {
-  title: `Dépannage adoucisseur Haute-Savoie (74) — Intervention rapide Annecy, Annemasse`,
+  title: `Dépannage adoucisseur Haute-Savoie (74) — Devis gratuit`,
   description:
-    `Dépannage adoucisseur d'eau en Haute-Savoie : panne, fuite, eau salée, calcaire qui revient. Intervention sous 24h à Annecy, Annemasse, Thonon, Chamonix et dans tout le 74.`,
+    `Dépannage adoucisseur en Haute-Savoie : panne, fuite, eau salée, calcaire qui revient. Jusqu'à 3 devis gratuits à Annecy, Annemasse, Thonon et tout le 74.`,
   alternates: {
     canonical: "/depannage-adoucisseur",
   },
   openGraph: {
-    title: `Dépannage adoucisseur Haute-Savoie (74) — Intervention rapide`,
+    title: `Dépannage adoucisseur Haute-Savoie (74) — Devis gratuit`,
     description:
-      `Votre adoucisseur est en panne en Haute-Savoie ? Intervention sous 24h à Annecy, Annemasse, Thonon, Chamonix. Diagnostic et réparation sur site.`,
+      `Votre adoucisseur est en panne en Haute-Savoie ? Décrivez la panne et comparez jusqu'à 3 devis de professionnels à Annecy, Annemasse, Thonon, Chamonix.`,
     url: `${siteConfig.domain}/depannage-adoucisseur`,
     type: "website",
     images: [
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `Dépannage adoucisseur Haute-Savoie (74) — Intervention rapide`,
-    description: `Votre adoucisseur est en panne en Haute-Savoie ? Intervention sous 24h, diagnostic et réparation sur site.`,
+    title: `Dépannage adoucisseur Haute-Savoie (74) — Devis gratuit`,
+    description: `Votre adoucisseur est en panne en Haute-Savoie ? Comparez jusqu'à 3 devis de professionnels du dépannage.`,
   },
 };
 
@@ -41,12 +41,12 @@ const faqItems = [
   {
     question: "Mon adoucisseur ne consomme plus de sel — est-ce une panne ?",
     answer:
-      "Pas nécessairement, mais c'est un signal d'alarme. Si le bac à sel est plein mais que le niveau ne baisse pas, l'adoucisseur ne se régénère plus. Causes possibles : vanne multivoies bloquée, timer défaillant, prise électrique coupée, ou bouchon de sel (pont de sel). Vérifiez d'abord le branchement électrique, puis appelez un technicien si le problème persiste.",
+      "Pas nécessairement, mais c'est un signal d'alarme. Si le bac à sel est plein mais que le niveau ne baisse pas, l'adoucisseur ne se régénère plus. Causes possibles : vanne multivoies bloquée, timer défaillant, prise électrique coupée, ou bouchon de sel (pont de sel). Vérifiez d'abord le branchement électrique, puis faites appel à un technicien si le problème persiste.",
   },
   {
     question: "Mon eau a un goût salé après adoucisseur — que faire ?",
     answer:
-      "Un goût salé indique que l'eau de rinçage post-régénération n'est pas correctement évacuée. Le cycle de rinçage est bloqué ou insuffisant. C'est une panne qui nécessite une intervention rapide car l'eau salée peut endommager vos équipements et est désagréable à consommer. Coupez l'adoucisseur en position bypass et appelez-nous.",
+      "Un goût salé indique que l'eau de rinçage post-régénération n'est pas correctement évacuée. Le cycle de rinçage est bloqué ou insuffisant. C'est une panne qui nécessite une intervention rapide car l'eau salée peut endommager vos équipements et est désagréable à consommer. Passez l'adoucisseur en position bypass et faites appel à un professionnel.",
   },
   {
     question: "Le calcaire est revenu malgré l'adoucisseur en marche — pourquoi ?",
@@ -56,7 +56,7 @@ const faqItems = [
   {
     question: "Y a-t-il une fuite sous mon adoucisseur — est-ce grave ?",
     answer:
-      "Une fuite, même minime, doit être traitée rapidement. Les adoucisseurs travaillent sous pression et une fuite peut s'aggraver rapidement. Coupez l'arrivée d'eau de l'adoucisseur (bypass) et contactez-nous. La plupart des fuites proviennent d'un joint usé, d'un raccord desserré ou d'une vanne endommagée — des réparations généralement rapides et peu coûteuses.",
+      "Une fuite, même minime, doit être traitée rapidement. Les adoucisseurs travaillent sous pression et une fuite peut s'aggraver rapidement. Coupez l'arrivée d'eau de l'adoucisseur (bypass) et faites appel à un professionnel. La plupart des fuites proviennent d'un joint usé, d'un raccord desserré ou d'une vanne endommagée — des réparations généralement rapides et peu coûteuses.",
   },
   {
     question: "Mon adoucisseur fait du bruit — est-ce normal ?",
@@ -66,7 +66,7 @@ const faqItems = [
   {
     question: "Combien coûte un dépannage d'adoucisseur en Haute-Savoie ?",
     answer:
-      "Le coût d'un dépannage dépend de la panne. Un déplacement + diagnostic coûte généralement 80 à 120 €. Une réparation simple (joint, nettoyage de vanne) : 80 à 200 €. Un remplacement de résine : 200 à 400 €. Un remplacement de vanne multivoies : 150 à 350 €. Nous établissons un devis transparent avant toute intervention.",
+      "Le coût d'un dépannage dépend de la panne. Un déplacement + diagnostic coûte généralement 80 à 120 €. Une réparation simple (joint, nettoyage de vanne) : 80 à 200 €. Un remplacement de résine : 200 à 400 €. Un remplacement de vanne multivoies : 150 à 350 €. Exigez un devis écrit avant toute intervention : vous pouvez comparer jusqu'à 3 devis gratuits.",
   },
 ];
 
@@ -77,7 +77,6 @@ const serviceSchema = {
   provider: {
     "@type": "HomeAndConstructionBusiness",
     name: siteConfig.name,
-    telephone: siteConfig.contact.phone,
     url: siteConfig.domain,
   },
   areaServed: {
@@ -85,7 +84,7 @@ const serviceSchema = {
     name: departementConfig.departementName,
   },
   description:
-    `Service de dépannage et réparation d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}. Intervention rapide sous 24h.`,
+    `Mise en relation avec des professionnels du dépannage d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}.`,
 };
 
 const faqSchema = {
@@ -114,16 +113,12 @@ export default function DepannagePage() {
           Dépannage adoucisseur d'eau en Haute-Savoie (74)
         </h1>
         <p className="text-lg text-gray-700 max-w-3xl">
-          Votre adoucisseur est en panne, fuit ou ne traite plus correctement l'eau ? Nos techniciens interviennent sous 24h dans tout le département — Annecy, Annemasse, Thonon-les-Bains, Chamonix, Cluses et toutes les communes de Haute-Savoie.
+          Votre adoucisseur est en panne, fuit ou ne traite plus correctement l'eau ? Décrivez la panne : votre demande est transmise à des professionnels du dépannage de votre secteur — Annecy, Annemasse, Thonon-les-Bains, Chamonix, Cluses et toutes les communes de Haute-Savoie.
         </p>
         <div className="flex flex-wrap gap-3 mt-6">
-          <a href={`tel:${siteConfig.contact.phone.replace(/\s/g, "")}`} className="inline-flex items-center gap-2 bg-red-600 text-white font-bold px-5 py-2.5 rounded-lg hover:bg-red-700 transition">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
-            Appeler maintenant
+          <a href="#devis" className="inline-flex items-center gap-2 bg-red-600 text-white font-bold px-5 py-2.5 rounded-lg hover:bg-red-700 transition">
+            Décrire ma panne
           </a>
-          <Link href="/contact" className="inline-flex items-center gap-2 border-2 border-gray-700 text-gray-700 font-semibold px-5 py-2.5 rounded-lg hover:bg-gray-50 transition">
-            Demander une intervention
-          </Link>
         </div>
       </Section>
 
@@ -198,11 +193,11 @@ export default function DepannagePage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              L'intervention d'un technicien qualifié
+              Ce que vous apporte un professionnel du dépannage
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Face à une défaillance, solliciter un expert permet de bénéficier de :
+                Face à une défaillance, faire appel à un professionnel permet de bénéficier de :
               </p>
               <ul className="list-disc list-inside space-y-2 ml-4">
                 <li>
@@ -212,7 +207,7 @@ export default function DepannagePage() {
                   <strong>Recommandations sur mesure :</strong> Remise en état, changement de composants ou renouvellement complet selon le cas
                 </li>
                 <li>
-                  <strong>Réactivité adaptée :</strong> Délai de 24-48h en situation normale, mobilisation express pour les urgences avérées
+                  <strong>Planification de l'intervention :</strong> le délai dépend du professionnel et de sa disponibilité — précisez l'urgence dans votre demande
                 </li>
                 <li>
                   <strong>Garantie des prestations :</strong> Engagement sur les réparations effectuées, utilisation de pièces certifiées constructeur
@@ -229,30 +224,30 @@ export default function DepannagePage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Service express pour situations critiques en {departementConfig.departementName}
+              Panne urgente en {departementConfig.departementName} : les bons réflexes
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Lors de défaillances majeures (écoulement abondant, contamination saline, arrêt complet du système), notre réseau de dépanneurs assure une couverture départementale complète :
+                En cas de défaillance majeure (écoulement abondant, contamination saline, arrêt complet du système), voici comment limiter les dégâts en attendant le professionnel :
               </p>
               <div className="bg-primary-50 p-6 rounded-lg">
                 <ul className="list-disc list-inside space-y-2">
-                  <li>Mobilisation sous 24 heures pour toute urgence constatée</li>
-                  <li>Maillage territorial incluant {departementConfig.mainCities.slice(0, 5).join(", ")} et l'ensemble des communes de {departementConfig.departementName}</li>
-                  <li>Analyse sur site et résolution immédiate lorsque la situation le permet</li>
-                  <li>Chiffrage détaillé communiqué avant démarrage des travaux</li>
+                  <li>Fermez la vanne d'arrivée ou passez l'adoucisseur en position bypass</li>
+                  <li>Débranchez l'appareil en cas de fuite près de la prise électrique</li>
+                  <li>Signalez l'urgence dans votre demande de devis ({departementConfig.mainCities.slice(0, 5).join(", ")} et toutes les communes de {departementConfig.departementName})</li>
+                  <li>Exigez un devis écrit avant toute intervention</li>
                 </ul>
               </div>
               <p>
-                Nous gérons régulièrement le{" "}
+                Vous pouvez notamment demander des devis pour le{" "}
                 <Link href="/villes/thonon-les-bains" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   dépannage d'adoucisseur à Thonon-les-Bains
                 </Link>
-                , les urgences à{" "}
+                , les pannes à{" "}
                 <Link href="/villes/bonneville" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   Bonneville
                 </Link>{" "}
-                ainsi que les interventions express à{" "}
+                ainsi que les réparations à{" "}
                 <Link href="/villes/sallanches" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   Sallanches
                 </Link>
@@ -277,9 +272,9 @@ export default function DepannagePage() {
                 <li>Rendement énergétique médiocre par rapport aux standards actuels</li>
               </ul>
               <p>
-                Nos techniciens vous orientent objectivement vers la solution la plus pertinente pour votre contexte. En cas de renouvellement préconisé, explorez nos{" "}
+                Un professionnel peut vous orienter vers la solution la plus pertinente pour votre contexte. En cas de renouvellement préconisé, consultez la page{" "}
                 <Link href="/adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
-                  offres d'installation clé en main en {departementConfig.departementName}
+                  installation d'adoucisseur en {departementConfig.departementName}
                 </Link> et parcourez notre{" "}
                 <Link href="/prix-adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   grille tarifaire fourniture et pose
@@ -290,11 +285,11 @@ export default function DepannagePage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Dépannage adoucisseur en Haute-Savoie : zones d'intervention
+              Dépannage adoucisseur en Haute-Savoie : zones couvertes
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Notre réseau intervient pour le dépannage d'adoucisseurs d'eau dans l'ensemble de
+                Vous pouvez demander des devis de dépannage d'adoucisseur partout dans
                 la Haute-Savoie. Chaque zone présente des caractéristiques d'eau différentes qui
                 peuvent accélérer l'usure de votre appareil :
               </p>
@@ -319,8 +314,8 @@ export default function DepannagePage() {
                 ))}
               </ul>
               <p className="mt-4">
-                Votre ville ne figure pas dans cette liste ? Contactez-nous : nos techniciens
-                couvrent l'intégralité du département de la Haute-Savoie.
+                Votre ville ne figure pas dans cette liste ? La demande de devis est ouverte à
+                toutes les communes de la Haute-Savoie.
               </p>
             </div>
           </section>
@@ -339,20 +334,22 @@ export default function DepannagePage() {
         </div>
       </Section>
 
+      <div id="devis" className="scroll-mt-20">
       <Section className="bg-gray-50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">
             Besoin d'une intervention de dépannage ?
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Contactez-nous pour une intervention rapide de dépannage de votre adoucisseur d'eau
-            en {departementConfig.departementName}. Nous intervenons dans tout le département.
+            Décrivez la panne de votre adoucisseur d'eau : votre demande est transmise à des
+            professionnels du dépannage en {departementConfig.departementName}, qui vous recontactent.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="depannage" />
           </div>
         </div>
       </Section>
+      </div>
     </>
   );
 }

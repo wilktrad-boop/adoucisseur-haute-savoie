@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
@@ -11,14 +11,14 @@ import { departementConfig } from "@/config/departement";
 export const metadata: Metadata = {
   title: `Installation d'un adoucisseur d'eau en Haute-Savoie (74) — Devis gratuit`,
   description:
-    `Installez un adoucisseur d'eau en Haute-Savoie (74) : eau dure jusqu'à 40 TH à Annecy, Annemasse, Cluses, Chamonix. Protégez plomberie et électroménager, économisez jusqu'à 30 % d'énergie. Devis gratuit sous 24h.`,
+    `Installez un adoucisseur d'eau en Haute-Savoie (74) : eau dure jusqu'à 40 TH à Annecy, Annemasse, Cluses, Chamonix. Comparez jusqu'à 3 devis gratuits.`,
   alternates: {
     canonical: "/adoucisseur",
   },
   openGraph: {
     title: `Installation d'un adoucisseur d'eau en Haute-Savoie (74) — Devis gratuit`,
     description:
-      `Installation d'adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH selon les zones. Devis gratuit sous 24h pour Annecy, Annemasse, Thonon et tout le 74.`,
+      `Installation d'adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH selon les zones. Jusqu'à 3 devis gratuits pour Annecy, Annemasse, Thonon et tout le 74.`,
     url: `${siteConfig.domain}/adoucisseur`,
     type: "website",
     images: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `Installation d'un adoucisseur d'eau en Haute-Savoie (74) — Devis gratuit`,
-    description: `Installation d'adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH. Devis gratuit sous 24h.`,
+    description: `Installation d'adoucisseur d'eau en Haute-Savoie : eau dure 18-40 TH. Comparez jusqu'à 3 devis gratuits.`,
   },
 };
 
@@ -46,12 +46,12 @@ const faqItems = [
   {
     question: "Combien coûte l'installation d'un adoucisseur en Haute-Savoie ?",
     answer:
-      "Le prix d'un adoucisseur d'eau installé en Haute-Savoie varie entre 1 000 € et 2 500 € fourni et posé, selon la taille de votre logement, le nombre d'occupants et la dureté de votre eau. Nous établissons un devis gratuit et personnalisé sous 24h après évaluation de vos besoins.",
+      "Le prix d'un adoucisseur d'eau installé en Haute-Savoie varie entre 1 000 € et 2 500 € fourni et posé, selon la taille de votre logement, le nombre d'occupants et la dureté de votre eau. Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur pour connaître le prix exact.",
   },
   {
     question: "Quelle est la dureté de l'eau recommandée après adoucisseur ?",
     answer:
-      "Un adoucisseur bien réglé produit une eau entre 8 et 15 TH, ce qui est idéal pour protéger vos équipements sans excès de sodium. En dessous de 8 TH, l'eau peut être agressive pour les canalisations en cuivre. Nos techniciens règlent l'appareil précisément selon la dureté initiale de votre eau et vos besoins.",
+      "Un adoucisseur bien réglé produit une eau entre 8 et 15 TH, ce qui est idéal pour protéger vos équipements sans excès de sodium. En dessous de 8 TH, l'eau peut être agressive pour les canalisations en cuivre. L'installateur règle l'appareil selon la dureté initiale de votre eau et vos besoins.",
   },
   {
     question: "Combien de sel consomme un adoucisseur en Haute-Savoie ?",
@@ -66,7 +66,7 @@ const faqItems = [
   {
     question: "Faut-il entretenir son adoucisseur régulièrement ?",
     answer:
-      "Oui, un entretien annuel est recommandé pour maintenir les performances et la durabilité de votre adoucisseur. Il comprend la vérification de la résine, le nettoyage de la vanne multivoies, le contrôle des paramètres de régénération et la mesure de la dureté en sortie. Découvrez nos offres d'entretien en Haute-Savoie.",
+      "Oui, un entretien annuel est recommandé pour maintenir les performances et la durabilité de votre adoucisseur. Il comprend la vérification de la résine, le nettoyage de la vanne multivoies, le contrôle des paramètres de régénération et la mesure de la dureté en sortie. Voir notre page sur l'entretien d'adoucisseur en Haute-Savoie.",
   },
 ];
 
@@ -77,7 +77,6 @@ const serviceSchema = {
   provider: {
     "@type": "HomeAndConstructionBusiness",
     name: siteConfig.name,
-    telephone: siteConfig.contact.phone,
     url: siteConfig.domain,
   },
   areaServed: {
@@ -85,7 +84,7 @@ const serviceSchema = {
     name: departementConfig.departementName,
   },
   description:
-    `Installation d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}. Devis gratuit et personnalisé.`,
+    `Mise en relation avec des installateurs d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}. Jusqu'à 3 devis gratuits.`,
 };
 
 const faqSchema = {
@@ -114,7 +113,7 @@ export default function AdoucisseurPage() {
           Installation d'un adoucisseur d'eau en Haute-Savoie
         </h1>
         <p className="text-lg text-gray-700 max-w-3xl">
-          Eau dure de 18 à 40 TH selon les zones — Genevois français, Chablais, vallée de l'Arve, bassin annécien. Un adoucisseur adapté protège vos équipements et améliore votre confort au quotidien. Devis gratuit sous 24h, intervention dans tout le département.
+          Eau dure de 18 à 40 TH selon les zones — Genevois français, Chablais, vallée de l'Arve, bassin annécien. Un adoucisseur adapté protège vos équipements et améliore votre confort au quotidien. Comparez gratuitement jusqu'à 3 devis d'installateurs, partout dans le département.
         </p>
         <div className="flex flex-wrap gap-3 mt-6">
           <Link href="/qualite-eau-haute-savoie" className="inline-flex items-center gap-2 text-sm text-blue-700 bg-blue-50 border border-blue-200 rounded-full px-4 py-1.5 hover:bg-blue-100 transition">
@@ -149,13 +148,13 @@ export default function AdoucisseurPage() {
                 <li>Factures de dépannage et remplacements prématurés</li>
               </ul>
               <p>
-                Équiper votre logement d'un dispositif d'adoucissement ramène le TH entre 8 et 12°fH, protégeant ainsi vos appareils quelle que soit l'origine montagnarde de votre eau. Un suivi régulier garantit cette protection sur le long terme – consultez nos{" "}
+                Équiper votre logement d'un dispositif d'adoucissement ramène le TH entre 8 et 12°fH, protégeant ainsi vos appareils quelle que soit l'origine montagnarde de votre eau. Un suivi régulier garantit cette protection sur le long terme – consultez notre page sur{" "}
                 <Link href="/entretien-adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
-                  prestations de maintenance en {departementConfig.departementName}
+                  l'entretien d'adoucisseur en {departementConfig.departementName}
                 </Link>.
               </p>
               <p>
-                Besoin d'un expert local ? Nos installateurs interviennent pour{" "}
+                Besoin d'un professionnel près de chez vous ? Comparez les devis d'installateurs pour{" "}
                 <Link href="/villes/annecy" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   adoucisseur Annecy
                 </Link>
@@ -298,11 +297,11 @@ export default function AdoucisseurPage() {
             Demandez un devis pour votre adoucisseur d'eau
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Obtenez un devis gratuit et personnalisé pour l'installation d'un adoucisseur d'eau
-            adapté à votre logement en {departementConfig.departementName}.
+            Comparez gratuitement jusqu'à 3 devis de professionnels de la {departementConfig.departementName} pour l'installation
+            d'un adoucisseur d'eau adapté à votre logement.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="adoucisseur" />
           </div>
         </div>
       </Section>

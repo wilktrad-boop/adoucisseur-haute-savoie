@@ -6,9 +6,8 @@ const principalesVilles = departementConfig.mainCities.slice(0, 3).join(", ");
 export const siteConfig = {
   name: departementConfig.siteName,
   domain: departementConfig.url,
-  description: `Installation, entretien et dépannage d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}. Devis gratuit pour ${principalesVilles} et toute la ${departementConfig.departementName}.`,
+  description: `Adoucisseur d'eau en ${departementConfig.departementName} : comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur pour l'installation, l'entretien ou le dépannage. ${principalesVilles} et toute la ${departementConfig.departementName}.`,
   contact: {
-    phone: "06 75 67 12 60",
     email: "contact@adoucisseur-haute-savoie.fr",
   },
 };
@@ -35,7 +34,7 @@ export const villes: Ville[] = [
     zone: "Lac d'Annecy",
     image: "/Villes/annecy.png",
     metaDescription:
-      "Adoucisseur d'eau à Annecy (74000) — eau dure 20-30 TH selon les quartiers. Installation, entretien et dépannage par des experts. Devis gratuit sous 24h, intervention en demi-journée.",
+      "Adoucisseur d'eau à Annecy (74000) — eau dure 20-30 TH selon les quartiers. Installation, entretien et dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Annecy-le-Vieux",
       "Seynod",
@@ -72,12 +71,12 @@ export const villes: Ville[] = [
       {
         question: "Combien coûte l'installation d'un adoucisseur à Annecy ?",
         answer:
-          "Le prix d'un adoucisseur d'eau à Annecy varie entre 1 000 € et 2 500 € fourni et posé, selon la taille du logement, le nombre d'occupants et la dureté locale (20-30 TH). Nous proposons un devis gratuit et personnalisé sous 24h, avec une intervention rapide possible en demi-journée. Pour les appartements du centre ou les maisons de Seynod et Meythet, nous adaptons le dimensionnement à chaque situation.",
+          "Le prix d'un adoucisseur d'eau à Annecy varie entre 1 000 € et 2 500 € fourni et posé, selon la taille du logement, le nombre d'occupants et la dureté locale (20-30 TH). Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur : pour les appartements du centre comme pour les maisons de Seynod et Meythet, le dimensionnement doit être adapté à chaque situation.",
       },
       {
         question: "Faut-il un adoucisseur dans un appartement à Annecy ?",
         answer:
-          "Oui, même en appartement, un adoucisseur est utile à Annecy. La dureté de l'eau (20-30 TH) encrasse les chauffe-eaux collectifs, les lave-linges individuels et détériore la robinetterie. L'installation dans un appartement est possible dès lors qu'on accède à l'arrivée d'eau froide du logement, généralement sous l'évier ou dans un placard technique. Nos techniciens réalisent régulièrement des poses dans les immeubles de Cran-Gevrier, Novel et Épagny.",
+          "Oui, même en appartement, un adoucisseur est utile à Annecy. La dureté de l'eau (20-30 TH) encrasse les chauffe-eaux collectifs, les lave-linges individuels et détériore la robinetterie. L'installation dans un appartement est possible dès lors qu'on accède à l'arrivée d'eau froide du logement, généralement sous l'évier ou dans un placard technique. C'est une installation courante dans les immeubles de Cran-Gevrier, Novel et Épagny.",
       },
       {
         question: "Y a-t-il du calcaire dans l'eau du lac d'Annecy ?",
@@ -92,7 +91,7 @@ export const villes: Ville[] = [
     codePostal: "74200",
     zone: "Chablais",
     metaDescription:
-      "Adoucisseur d'eau à Thonon-les-Bains (74200) — eau dure 25-35 TH dans le Chablais. Installation, entretien et dépannage par des experts. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Thonon-les-Bains (74200) — eau dure 25-35 TH dans le Chablais. Installation, entretien et dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "Rives du Léman",
@@ -121,9 +120,9 @@ export const villes: Ville[] = [
           "Oui. L'eau du robinet à Thonon n'est pas l'eau brute du lac : elle est traitée et complétée par des captages souterrains dans les formations calcaires du Chablais, ce qui l'enrichit en calcium et magnésium. La dureté mesurée (25-35 TH) confirme que le calcaire pose des problèmes réels sur les installations domestiques, indépendamment de la proximité du lac.",
       },
       {
-        question: "Intervenez-vous à Vongy et dans les communes autour de Thonon ?",
+        question: "Peut-on demander un devis à Vongy et dans les communes autour de Thonon ?",
         answer:
-          "Oui, nous couvrons Thonon-les-Bains dans son intégralité (Centre-ville, Vongy, Concise, Marlioz, Rives du Léman) ainsi que les communes voisines du Chablais. La dureté de l'eau est similaire sur tout le secteur. Devis gratuit sous 24h, intervention possible en demi-journée.",
+          "Oui, la demande de devis couvre Thonon-les-Bains dans son intégralité (Centre-ville, Vongy, Concise, Marlioz, Rives du Léman) ainsi que les communes voisines du Chablais. La dureté de l'eau est similaire sur tout le secteur. Jusqu'à 3 devis gratuits, sans engagement.",
       },
     ],
   },
@@ -133,7 +132,7 @@ export const villes: Ville[] = [
     codePostal: "74100",
     zone: "Genevois français",
     metaDescription:
-      "Adoucisseur d'eau à Annemasse (74100) — eau très dure 28-36 TH dans le Genevois français. Installation, entretien et dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Annemasse (74100) — eau très dure 28-36 TH dans le Genevois français. Installation, entretien et dépannage. Jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "Le Perrier",
@@ -161,12 +160,12 @@ export const villes: Ville[] = [
       {
         question: "Peut-on installer un adoucisseur dans un appartement à Annemasse ?",
         answer:
-          "Oui, tout à fait. L'installation en appartement est possible dès lors qu'il y a un accès à l'arrivée d'eau générale du logement (souvent sous l'évier ou dans un placard technique). Nos techniciens sont habitués aux installations en milieu urbain dense dans le Genevois français. Dans certaines copropriétés, une installation centralisée sur la colonne montante peut être envisagée avec l'accord du syndic.",
+          "Oui, tout à fait. L'installation en appartement est possible dès lors qu'il y a un accès à l'arrivée d'eau générale du logement (souvent sous l'évier ou dans un placard technique). C'est une installation courante en milieu urbain dense dans le Genevois français. Dans certaines copropriétés, une installation centralisée sur la colonne montante peut être envisagée avec l'accord du syndic.",
       },
       {
-        question: "Intervenez-vous à Gaillard et Vétraz-Monthoux ?",
+        question: "Peut-on demander un devis à Gaillard et Vétraz-Monthoux ?",
         answer:
-          "Oui, nous couvrons l'ensemble de l'agglomération d'Annemasse : Gaillard, Vétraz-Monthoux, Ambilly, Ville-la-Grand et les communes limitrophes. La dureté de l'eau est similaire sur tout le Genevois français (28-36 TH), ce qui rend l'adoucisseur particulièrement pertinent dans tout ce secteur.",
+          "Oui, la demande de devis couvre l'ensemble de l'agglomération d'Annemasse : Gaillard, Vétraz-Monthoux, Ambilly, Ville-la-Grand et les communes limitrophes. La dureté de l'eau est similaire sur tout le Genevois français (28-36 TH), ce qui rend l'adoucisseur particulièrement pertinent dans tout ce secteur.",
       },
     ],
   },
@@ -176,7 +175,7 @@ export const villes: Ville[] = [
     codePostal: "74300",
     zone: "Vallée de l'Arve",
     metaDescription:
-      "Adoucisseur d'eau à Cluses (74300) — eau très dure 30-40 TH dans la vallée de l'Arve. Installation, entretien et dépannage. Devis gratuit sous 24h, intervention rapide.",
+      "Adoucisseur d'eau à Cluses (74300) — eau très dure 30-40 TH dans la vallée de l'Arve. Installation, entretien et dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "La Sardagne",
@@ -200,14 +199,14 @@ export const villes: Ville[] = [
           "La dureté de l'eau à Cluses atteint 30 à 40 TH selon les secteurs — c'est l'une des valeurs les plus élevées de Haute-Savoie. Cette eau extrêmement dure provient de captages dans les formations calcaires et dolomitiques du Faucigny. À ces niveaux, les dépôts de tartre sont visibles en quelques semaines sur la robinetterie et les équipements. Un adoucisseur est indispensable pour protéger votre installation.",
       },
       {
-        question: "Intervenez-vous à Scionzier et Marignier ?",
+        question: "Peut-on demander un devis à Scionzier et Marignier ?",
         answer:
-          "Oui, nous couvrons l'ensemble de la vallée de l'Arve autour de Cluses : Scionzier, Marignier, Thyez, Nancy-sur-Cluses et les communes environnantes. La dureté de l'eau est similaire sur tout ce secteur (30-40 TH), ce qui justifie fortement l'installation d'un adoucisseur dans toute la zone.",
+          "Oui, la demande de devis couvre l'ensemble de la vallée de l'Arve autour de Cluses : Scionzier, Marignier, Thyez, Nancy-sur-Cluses et les communes environnantes. La dureté de l'eau est similaire sur tout ce secteur (30-40 TH), ce qui justifie fortement l'installation d'un adoucisseur dans toute la zone.",
       },
       {
         question: "Combien coûte un adoucisseur à Cluses avec une eau à 35-40 TH ?",
         answer:
-          "Pour une eau à 35-40 TH à Cluses, il est important de choisir un adoucisseur correctement dimensionné pour la dureté locale. Le prix fourni et posé varie entre 1 200 € et 2 800 € selon la taille du foyer et le modèle. Un appareil sous-dimensionné ne suffira pas à traiter efficacement une eau aussi calcaire. Nous établissons un devis gratuit et personnalisé sous 24h après évaluation de vos besoins.",
+          "Pour une eau à 35-40 TH à Cluses, il est important de choisir un adoucisseur correctement dimensionné pour la dureté locale. Le prix fourni et posé varie entre 1 200 € et 2 800 € selon la taille du foyer et le modèle. Un appareil sous-dimensionné ne suffira pas à traiter efficacement une eau aussi calcaire. Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur.",
       },
     ],
   },
@@ -217,7 +216,7 @@ export const villes: Ville[] = [
     codePostal: "74700",
     zone: "Pays du Mont-Blanc",
     metaDescription:
-      "Adoucisseur d'eau à Sallanches (74700) — eau dure 22-32 TH dans le Pays du Mont-Blanc. Installation, entretien, dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Sallanches (74700) — eau dure 22-32 TH dans le Pays du Mont-Blanc. Installation, entretien, dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Saint-Martin",
       "Saint-Roch",
@@ -241,14 +240,14 @@ export const villes: Ville[] = [
           "Oui, la dureté de l'eau à Sallanches varie de 22 à 32 TH selon les secteurs. Si l'altitude apporte des eaux de montagne naturellement plus douces dans certaines zones, le réseau intercommunal distribue aussi des eaux issues de captages plus minéralisés. À partir de 22 TH, le tartre se dépose progressivement sur les équipements, et un adoucisseur est recommandé pour préserver la plomberie et l'électroménager.",
       },
       {
-        question: "Intervenez-vous à Cordon et Domancy ?",
+        question: "Peut-on demander un devis à Cordon et Domancy ?",
         answer:
-          "Oui, nous couvrons Sallanches et toutes les communes du Pays du Mont-Blanc : Cordon, Domancy, Combloux, Megève et les alentours. Nos techniciens sont habitués aux installations en zone de montagne, y compris dans les chalets difficiles d'accès. Devis gratuit sous 24h.",
+          "Oui, la demande de devis couvre Sallanches et toutes les communes du Pays du Mont-Blanc : Cordon, Domancy, Combloux, Megève et les alentours. Elle est transmise à des installateurs de votre secteur, habitués aux installations en zone de montagne, y compris dans les chalets difficiles d'accès. Jusqu'à 3 devis gratuits.",
       },
       {
         question: "Un adoucisseur est-il adapté pour un chalet de montagne à Sallanches ?",
         answer:
-          "Oui, et c'est particulièrement utile pour les chalets équipés de planchers chauffants ou de systèmes de chauffage central à eau : le tartre réduit l'efficacité de ces installations et augmente la consommation d'énergie. Nous proposons des solutions adaptées aux chalets, y compris pour les résidences secondaires avec mises en veille prolongées.",
+          "Oui, et c'est particulièrement utile pour les chalets équipés de planchers chauffants ou de systèmes de chauffage central à eau : le tartre réduit l'efficacité de ces installations et augmente la consommation d'énergie. Il existe des solutions adaptées aux chalets, y compris pour les résidences secondaires avec mises en veille prolongées.",
       },
     ],
   },
@@ -258,7 +257,7 @@ export const villes: Ville[] = [
     codePostal: "74130",
     zone: "Vallée de l'Arve",
     metaDescription:
-      "Adoucisseur d'eau à Bonneville (74130) — eau très dure 28-38 TH dans la vallée de l'Arve. Installation, entretien et dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Bonneville (74130) — eau très dure 28-38 TH dans la vallée de l'Arve. Installation, entretien et dépannage. Jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre ancien",
       "Pontchy",
@@ -282,9 +281,9 @@ export const villes: Ville[] = [
           "La dureté de l'eau à Bonneville oscille entre 28 et 38 TH selon les secteurs. Les quartiers reliés aux nappes alluviales de l'Arve affichent les valeurs les plus élevées. À ce niveau, l'eau est classée 'très dure' à 'extrêmement dure', et un adoucisseur est fortement recommandé pour protéger vos équipements domestiques.",
       },
       {
-        question: "Intervenez-vous à Ayse et Saint-Jeoire ?",
+        question: "Peut-on demander un devis à Ayse et Saint-Jeoire ?",
         answer:
-          "Oui, nous couvrons Bonneville et toutes les communes de la vallée de l'Arve : Ayse, Saint-Jeoire, Marignier, Reignier-Ésery et les environs. La dureté de l'eau est similaire sur tout ce secteur. Nos techniciens interviennent pour l'installation, l'entretien et le dépannage d'adoucisseurs.",
+          "Oui, la demande de devis couvre Bonneville et toutes les communes de la vallée de l'Arve : Ayse, Saint-Jeoire, Marignier, Reignier-Ésery et les environs. La dureté de l'eau est similaire sur tout ce secteur. Votre demande est transmise à des installateurs de votre secteur pour l'installation, l'entretien ou le dépannage de votre adoucisseur.",
       },
       {
         question: "J'emménage dans un logement neuf à Bonneville, faut-il un adoucisseur ?",
@@ -299,7 +298,7 @@ export const villes: Ville[] = [
     codePostal: "74150",
     zone: "Albanais",
     metaDescription:
-      "Adoucisseur d'eau à Rumilly (74150) — eau extrêmement dure 30-40 TH dans l'Albanais. Installation, entretien et dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Rumilly (74150) — eau extrêmement dure 30-40 TH dans l'Albanais. Installation, entretien et dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "Moye",
@@ -323,9 +322,9 @@ export const villes: Ville[] = [
           "Rumilly est alimentée par des nappes karstiques qui traversent les plateaux calcaires de l'Albanais. Ces formations géologiques enrichissent naturellement l'eau en calcium et magnésium. La dureté atteint 30 à 40 TH — parmi les valeurs les plus élevées de Haute-Savoie. À ce niveau, les dépôts de tartre se forment rapidement sur tous les équipements en contact avec l'eau chaude.",
       },
       {
-        question: "Intervenez-vous dans les communes autour de Rumilly ?",
+        question: "Peut-on demander un devis dans les communes autour de Rumilly ?",
         answer:
-          "Oui, nous couvrons Rumilly et toutes les communes de l'Albanais : Moye, Sales, Boussy, Massonnaz, Hauteville-sur-Fier et les environs. La qualité de l'eau est similaire sur tout le secteur. Nos techniciens interviennent pour l'installation, l'entretien et le dépannage d'adoucisseurs dans toute la zone.",
+          "Oui, la demande de devis couvre Rumilly et toutes les communes de l'Albanais : Moye, Sales, Boussy, Massonnaz, Hauteville-sur-Fier et les environs. La qualité de l'eau est similaire sur tout le secteur. Votre demande est transmise à des installateurs de votre secteur pour l'installation, l'entretien ou le dépannage de votre adoucisseur.",
       },
       {
         question: "Combien de sel consomme un adoucisseur avec une eau à 35-40 TH à Rumilly ?",
@@ -340,7 +339,7 @@ export const villes: Ville[] = [
     codePostal: "74400",
     zone: "Mont-Blanc",
     metaDescription:
-      "Adoucisseur d'eau à Chamonix-Mont-Blanc (74400) — spécialiste chalets et résidences secondaires. Eau 18-28 TH malgré les glaciers. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Chamonix-Mont-Blanc (74400) : chalets et résidences secondaires. Eau 18-28 TH malgré les glaciers. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "Les Praz",
@@ -367,12 +366,12 @@ export const villes: Ville[] = [
       {
         question: "Un adoucisseur est-il utile pour une résidence secondaire à Chamonix ?",
         answer:
-          "Oui, et c'est même particulièrement recommandé. Lors des périodes d'inoccupation, le tartre se concentre dans les canalisations et les chauffe-eaux stagnants. Au retour, les dépôts peuvent endommager les équipements ou altérer la qualité de l'eau. Un adoucisseur avec mise en veille automatique protège votre installation même en votre absence. Nous proposons des solutions spécifiquement adaptées aux résidences secondaires du massif du Mont-Blanc.",
+          "Oui, et c'est même particulièrement recommandé. Lors des périodes d'inoccupation, le tartre se concentre dans les canalisations et les chauffe-eaux stagnants. Au retour, les dépôts peuvent endommager les équipements ou altérer la qualité de l'eau. Un adoucisseur avec mise en veille automatique protège votre installation même en votre absence. Les installateurs proposent des solutions adaptées aux résidences secondaires du massif du Mont-Blanc.",
       },
       {
-        question: "Intervenez-vous à Argentière et aux Houches ?",
+        question: "Peut-on demander un devis à Argentière et aux Houches ?",
         answer:
-          "Oui, nous couvrons l'ensemble de la vallée de Chamonix : le centre-ville, Les Praz, Argentière, Les Houches, Servoz et Les Bossons. Nos techniciens interviennent pour l'installation, l'entretien et le dépannage d'adoucisseurs d'eau. Devis gratuit sous 24h, installation possible en demi-journée.",
+          "Oui, la demande de devis couvre l'ensemble de la vallée de Chamonix : le centre-ville, Les Praz, Argentière, Les Houches, Servoz et Les Bossons. Elle est transmise à des installateurs de votre secteur pour l'installation, l'entretien ou le dépannage d'adoucisseurs d'eau. Jusqu'à 3 devis gratuits, sans engagement.",
       },
     ],
   },
@@ -382,7 +381,7 @@ export const villes: Ville[] = [
     codePostal: "74800",
     zone: "Faucigny",
     metaDescription:
-      "Adoucisseur d'eau à La Roche-sur-Foron (74800) — eau très dure 26-34 TH dans le Faucigny. Installation, entretien et dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à La Roche-sur-Foron (74800) — eau très dure 26-34 TH dans le Faucigny. Installation, entretien et dépannage. Jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre historique",
       "Saint-Sigismond",
@@ -406,9 +405,9 @@ export const villes: Ville[] = [
           "La dureté de l'eau à La Roche-sur-Foron varie entre 26 et 34 TH selon les secteurs. Cette eau est classée 'très dure' et provient des formations calcaires du Faucigny. À ces niveaux, le tartre affecte progressivement tous les équipements en contact avec l'eau chaude : chauffe-eau, robinetterie, lave-linge. Un adoucisseur est recommandé pour protéger votre installation.",
       },
       {
-        question: "Intervenez-vous à Saint-Sigismond et Arenthon ?",
+        question: "Peut-on demander un devis à Saint-Sigismond et Arenthon ?",
         answer:
-          "Oui, nous couvrons La Roche-sur-Foron et l'ensemble du Faucigny : Saint-Sigismond, Arenthon, Saint-Pierre-en-Faucigny, Etaux et les communes alentours. Nos techniciens interviennent pour l'installation, l'entretien et le dépannage d'adoucisseurs dans toute la zone. Devis gratuit sous 24h.",
+          "Oui, la demande de devis couvre La Roche-sur-Foron et l'ensemble du Faucigny : Saint-Sigismond, Arenthon, Saint-Pierre-en-Faucigny, Etaux et les communes alentours. Elle est transmise à des installateurs de votre secteur pour l'installation, l'entretien ou le dépannage d'adoucisseurs. Jusqu'à 3 devis gratuits.",
       },
       {
         question: "J'ai un logement neuf à La Roche-sur-Foron, quand installer un adoucisseur ?",
@@ -423,7 +422,7 @@ export const villes: Ville[] = [
     codePostal: "74160",
     zone: "Genevois français",
     metaDescription:
-      "Adoucisseur d'eau à Saint-Julien-en-Genevois (74160) — eau très dure 28-38 TH. Installation, entretien et dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Saint-Julien-en-Genevois (74160) — eau très dure 28-38 TH. Installation, entretien et dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "Neydens",
@@ -449,14 +448,14 @@ export const villes: Ville[] = [
           "La dureté de l'eau à Saint-Julien-en-Genevois et dans le Genevois français varie de 28 à 38 TH selon les communes. Les secteurs d'Archamps, Collonges-sous-Salève et Viry sont particulièrement concernés. À ces niveaux, un adoucisseur est fortement recommandé pour protéger vos équipements et réduire votre consommation de produits lessiviels.",
       },
       {
-        question: "Intervenez-vous dans les communes autour de Saint-Julien ?",
+        question: "Peut-on demander un devis dans les communes autour de Saint-Julien ?",
         answer:
-          "Oui, nous couvrons l'ensemble du canton de Saint-Julien-en-Genevois : Archamps, Collonges-sous-Salève, Neydens, Bossey, Viry, Valleiry et toutes les communes limitrophes. La qualité de l'eau est similaire sur tout le secteur, ce qui rend l'installation d'un adoucisseur particulièrement pertinente dans toute cette zone frontalière.",
+          "Oui, la demande de devis couvre l'ensemble du canton de Saint-Julien-en-Genevois : Archamps, Collonges-sous-Salève, Neydens, Bossey, Viry, Valleiry et toutes les communes limitrophes. La qualité de l'eau est similaire sur tout le secteur, ce qui rend l'installation d'un adoucisseur particulièrement pertinente dans toute cette zone frontalière.",
       },
       {
         question: "Combien coûte l'installation d'un adoucisseur à Saint-Julien-en-Genevois ?",
         answer:
-          "Le prix d'un adoucisseur à Saint-Julien-en-Genevois varie entre 1 200€ et 2 800€ fourni et posé selon la taille du logement et la dureté locale de l'eau. Nous établissons un devis gratuit et personnalisé sous 24h. Pour une eau à 35 TH, un adoucisseur de capacité suffisante est recommandé pour garantir une eau correctement adoucie même en forte consommation.",
+          "Le prix d'un adoucisseur à Saint-Julien-en-Genevois varie entre 1 200€ et 2 800€ fourni et posé selon la taille du logement et la dureté locale de l'eau. Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur. Pour une eau à 35 TH, un adoucisseur de capacité suffisante est recommandé pour garantir une eau correctement adoucie même en forte consommation.",
       },
     ],
   },
@@ -466,7 +465,7 @@ export const villes: Ville[] = [
     codePostal: "74500",
     zone: "Chablais",
     metaDescription:
-      "Adoucisseur d'eau à Évian-les-Bains (74500) — eau du robinet calcaire 22-30 TH malgré la source Évian. Installation et entretien. Devis gratuit.",
+      "Adoucisseur d'eau à Évian-les-Bains (74500) — eau du robinet calcaire 22-30 TH malgré la source Évian. Installation et entretien. Jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre thermal",
       "Neuvecelle",
@@ -491,14 +490,14 @@ export const villes: Ville[] = [
           "Non, c'est une idée reçue très répandue. La source Évian (exploitée par Danone) est un captage privé distinct du réseau public d'eau potable. L'eau du robinet à Évian-les-Bains provient d'autres captages alpins et présente une dureté de 22 à 30 TH, ce qui est considéré comme de l'eau dure à très dure. Un adoucisseur est donc utile pour les habitants d'Évian, comme pour leurs voisins du Chablais.",
       },
       {
-        question: "Intervenez-vous à Neuvecelle, Lugrin et Meillerie ?",
+        question: "Peut-on demander un devis à Neuvecelle, Lugrin et Meillerie ?",
         answer:
-          "Oui, nous couvrons Évian-les-Bains et toutes les communes du Chablais riverain du Léman : Neuvecelle, Maxilly-sur-Léman, Saint-Gingolph, Lugrin, Meillerie et au-delà. La dureté de l'eau est relativement homogène sur tout ce secteur (22-30 TH), ce qui justifie l'installation d'un adoucisseur dans toute la zone.",
+          "Oui, la demande de devis couvre Évian-les-Bains et toutes les communes du Chablais riverain du Léman : Neuvecelle, Maxilly-sur-Léman, Saint-Gingolph, Lugrin, Meillerie et au-delà. La dureté de l'eau est relativement homogène sur tout ce secteur (22-30 TH), ce qui justifie l'installation d'un adoucisseur dans toute la zone.",
       },
       {
         question: "Un adoucisseur est-il adapté pour une résidence secondaire à Évian ?",
         answer:
-          "Oui, et c'est particulièrement important pour les résidences inoccupées plusieurs mois. Le tartre se concentre dans les canalisations et les ballons d'eau chaude pendant les périodes sans circulation. Nous proposons des adoucisseurs avec mise en veille programmable, adaptés aux résidences secondaires du bord du Léman.",
+          "Oui, et c'est particulièrement important pour les résidences inoccupées plusieurs mois. Le tartre se concentre dans les canalisations et les ballons d'eau chaude pendant les périodes sans circulation. Il existe des adoucisseurs avec mise en veille programmable, adaptés aux résidences secondaires du bord du Léman.",
       },
     ],
   },

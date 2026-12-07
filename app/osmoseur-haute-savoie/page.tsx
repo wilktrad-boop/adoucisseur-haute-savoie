@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
@@ -10,7 +10,7 @@ import { departementConfig } from "@/config/departement";
 
 export const metadata: Metadata = {
   title: `Osmoseur et filtration de l'eau en ${departementConfig.departementName} — Installation et devis`,
-  description: `Installez un osmoseur à domicile en ${departementConfig.departementName} : eau ultra-pure, sans calcaire ni micropolluants. Devis gratuit sous 24h à Annecy, Annemasse, Thonon et partout en ${departementConfig.departementName}.`,
+  description: `Osmoseur en ${departementConfig.departementName} : eau ultra-pure, sans calcaire ni micropolluants. Devis gratuits de professionnels à Annecy, Annemasse, Thonon et tout le 74.`,
   alternates: {
     canonical: "/osmoseur-haute-savoie",
   },
@@ -28,12 +28,11 @@ const pageSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: `Installation d'osmoseur en ${departementConfig.departementName}`,
-  description: `Service d'installation d'osmoseurs inversés et systèmes de filtration de l'eau en ${departementConfig.departementName}.`,
+  description: `Mise en relation avec des installateurs d'osmoseurs inversés et de systèmes de filtration de l'eau en ${departementConfig.departementName}.`,
   provider: {
     "@type": "LocalBusiness",
     name: siteConfig.name,
     url: siteConfig.domain,
-    telephone: siteConfig.contact.phone,
     areaServed: {
       "@type": "AdministrativeArea",
       name: departementConfig.departementName,
@@ -64,7 +63,7 @@ const faqItems = [
   {
     question: "Combien coûte l'installation d'un osmoseur en Haute-Savoie ?",
     answer:
-      "Le prix d'un osmoseur sous évier installé en Haute-Savoie varie entre 400 € et 900 € fourni et posé selon le modèle et le nombre d'étages de filtration (3, 5 ou 7 étages). Les osmoseurs avec réservoir et robinet dédié sont plus pratiques. Les filtres consommables sont à changer tous les 6 à 12 mois (30 à 80 € selon le modèle). Nous établissons un devis gratuit et personnalisé sur site.",
+      "Le prix d'un osmoseur sous évier installé en Haute-Savoie varie entre 400 € et 900 € fourni et posé selon le modèle et le nombre d'étages de filtration (3, 5 ou 7 étages). Les osmoseurs avec réservoir et robinet dédié sont plus pratiques. Les filtres consommables sont à changer tous les 6 à 12 mois (30 à 80 € selon le modèle). Comparez gratuitement les devis de professionnels de votre secteur pour connaître le prix exact.",
   },
   {
     question: "Puis-je installer un osmoseur sans adoucisseur ?",
@@ -94,17 +93,11 @@ export default function OsmoseurHauteSavoiePage() {
             Eau ultra-pure au robinet grâce à l'osmose inverse. Idéal en complément d'un adoucisseur pour une eau de boisson débarrassée du calcaire, des nitrates et des micropolluants.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link
-              href="/contact"
+            <a
+              href="#devis"
               className="bg-white text-primary-700 font-bold px-6 py-3 rounded-lg hover:bg-green-50 transition text-center"
             >
-              Devis gratuit sous 24h
-            </Link>
-            <a
-              href={`tel:${siteConfig.contact.phone.replace(/\s/g, "")}`}
-              className="border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition text-center"
-            >
-              {siteConfig.contact.phone}
+              Demander mes devis gratuits
             </a>
           </div>
         </div>
@@ -190,17 +183,17 @@ export default function OsmoseurHauteSavoiePage() {
           </div>
           <div className="mt-6 bg-primary-50 border border-primary-200 rounded-lg p-4">
             <p className="text-primary-800 font-medium">
-              💡 Notre recommandation pour la Haute-Savoie : la combinaison adoucisseur + osmoseur est idéale. L'adoucisseur protège toutes vos canalisations et équipements. L'osmoseur vous fournit une eau de boisson parfaite, exempte de calcaire résiduel et de micropolluants.
+              💡 Le bon combo pour la Haute-Savoie : la combinaison adoucisseur + osmoseur est idéale. L'adoucisseur protège toutes vos canalisations et équipements. L'osmoseur vous fournit une eau de boisson parfaite, exempte de calcaire résiduel et de micropolluants.
             </p>
           </div>
         </div>
       </Section>
 
-      {/* Nos prestations */}
+      {/* Prestations */}
       <Section className="py-16">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-gray-900 mb-8">
-            Nos prestations osmoseur en Haute-Savoie
+            Les prestations osmoseur en Haute-Savoie
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {[
@@ -212,7 +205,7 @@ export default function OsmoseurHauteSavoiePage() {
               {
                 icon: "🔄",
                 title: "Remplacement des cartouches",
-                desc: "Changement des filtres sédiments, charbon actif et membrane d'osmose selon les préconisations fabricant. Nous assurons le suivi de vos consommables.",
+                desc: "Changement des filtres sédiments, charbon actif et membrane d'osmose selon les préconisations fabricant. L'installateur peut assurer le suivi de vos consommables.",
               },
               {
                 icon: "🏔️",
@@ -241,10 +234,10 @@ export default function OsmoseurHauteSavoiePage() {
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Zones d'intervention pour l'osmoseur en Haute-Savoie
+            Osmoseur en Haute-Savoie : communes couvertes
           </h2>
           <p className="text-gray-700 mb-6">
-            Nos techniciens interviennent dans toute la Haute-Savoie (74) pour l'installation et la maintenance d'osmoseurs :
+            Vous pouvez demander des devis dans toute la Haute-Savoie (74) pour l'installation et la maintenance d'un osmoseur :
           </p>
           <div className="flex flex-wrap gap-3">
             {[
@@ -270,7 +263,7 @@ export default function OsmoseurHauteSavoiePage() {
             ))}
           </div>
           <p className="text-sm text-gray-500 mt-4">
-            Votre commune n'est pas dans la liste ? <Link href="/contact" className="text-primary-600 hover:underline">Contactez-nous</Link> — nous couvrons tout le département.
+            Votre commune n'est pas dans la liste ? <Link href="/contact" className="text-primary-600 hover:underline">Faites quand même votre demande</Link> : elle couvre tout le département.
           </p>
         </div>
       </Section>
@@ -286,19 +279,21 @@ export default function OsmoseurHauteSavoiePage() {
       </Section>
 
       {/* CTA */}
+      <div id="devis" className="scroll-mt-20">
       <Section className="bg-primary-600 text-white py-14">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">
             Installez votre osmoseur en Haute-Savoie
           </h2>
           <p className="text-primary-100 text-lg mb-8">
-            Devis gratuit et personnalisé sous 24h. Nos techniciens interviennent sur tout le département 74.
+            Comparez gratuitement les devis de professionnels de votre secteur, partout dans le département 74.
           </p>
-          <div className="bg-white rounded-lg p-6 md:p-8">
-            <LeadForm />
+          <div className="bg-white rounded-lg p-6 md:p-8 text-left">
+            <DevisWidget refererCode="osmoseur" />
           </div>
         </div>
       </Section>
+      </div>
 
       {/* Related services */}
       <Section className="py-12">

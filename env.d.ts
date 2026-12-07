@@ -1,6 +1,5 @@
 declare namespace NodeJS {
-  interface ProcessEnv {
-    FORMSPREE_FORM_ID?: string;
-  }
+  // Aucune variable d'environnement n'est requise : les demandes de devis
+  // passent par le widget ViteUnDevis (components/DevisWidget.tsx).
+  interface ProcessEnv {}
 }
-

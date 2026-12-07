@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
 import { siteConfig } from "@/config/site";
@@ -10,14 +10,14 @@ import { departementConfig } from "@/config/departement";
 export const metadata: Metadata = {
   title: `Entretien d'adoucisseur d'eau en ${departementConfig.departementName} - Maintenance et révision`,
   description:
-    `Entretien régulier de votre adoucisseur d'eau en ${departementConfig.departementName}. Fréquence, signes d'alerte, coûts. Service professionnel disponible à ${departementConfig.mainCities.slice(0, 4).join(", ")} et dans tout le département.`,
+    `Entretien d'adoucisseur d'eau en ${departementConfig.departementName} : fréquence, signes d'alerte, coûts. Jusqu'à 3 devis gratuits à ${departementConfig.mainCities.slice(0, 3).join(", ")} et dans le 74.`,
   alternates: {
     canonical: "/entretien-adoucisseur",
   },
   openGraph: {
     title: `Entretien d'adoucisseur d'eau en ${departementConfig.departementName} - Maintenance et révision`,
     description:
-      `Entretien régulier de votre adoucisseur d'eau en ${departementConfig.departementName}. Service professionnel disponible.`,
+      `Entretien régulier de votre adoucisseur d'eau en ${departementConfig.departementName}. Comparez jusqu'à 3 devis gratuits de professionnels.`,
     url: `${siteConfig.domain}/entretien-adoucisseur`,
     type: "website",
     images: [
@@ -49,7 +49,7 @@ const serviceSchema = {
     name: departementConfig.departementName,
   },
   description:
-    `Service d'entretien et de maintenance d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}.`,
+    `Mise en relation avec des professionnels de l'entretien et de la maintenance d'adoucisseurs d'eau dans le département de la ${departementConfig.departementName}.`,
 };
 
 export default function EntretienPage() {
@@ -62,7 +62,7 @@ export default function EntretienPage() {
           Entretien d'adoucisseur d'eau en {departementConfig.departementName}
         </h1>
         <p className="text-lg text-gray-700 max-w-3xl">
-          La longévité et l'efficacité de votre installation dépendent directement de la qualité du suivi technique. Apprenez quand planifier les interventions, quels signaux surveiller, et comment nos professionnels assurent la pérennité de votre équipement dans toute la{" "}
+          La longévité et l'efficacité de votre installation dépendent directement de la qualité du suivi technique. Apprenez quand planifier les interventions, quels signaux surveiller, et comparez les devis de professionnels qui assurent la pérennité de votre équipement dans toute la{" "}
           {departementConfig.departementName}.
         </p>
       </Section>
@@ -125,9 +125,9 @@ export default function EntretienPage() {
                 </ul>
               </div>
               <p>
-                Face à l'un de ces symptômes, contactez rapidement un spécialiste pour établir un diagnostic précis. Pour les pannes avérées nécessitant une réparation, consultez nos{" "}
+                Face à l'un de ces symptômes, contactez rapidement un spécialiste pour établir un diagnostic précis. Pour les pannes avérées nécessitant une réparation, consultez notre page sur le{" "}
                 <Link href="/depannage-adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
-                  prestations de dépannage rapide en {departementConfig.departementName}
+                  dépannage d'adoucisseur en {departementConfig.departementName}
                 </Link>.
               </p>
             </div>
@@ -210,7 +210,7 @@ export default function EntretienPage() {
                 Ces formules préventives maximisent la longévité de votre matériel et minimisent les risques de pannes onéreuses.
               </p>
               <p>
-                Nous assurons notamment l'
+                Vous pouvez notamment demander des devis pour l'
                 <Link href="/villes/annecy" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   entretien d'adoucisseur à Annecy
                 </Link>
@@ -229,11 +229,11 @@ export default function EntretienPage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Entretien adoucisseur en Haute-Savoie : où intervenons-nous ?
+              Entretien adoucisseur en Haute-Savoie : quelle fréquence selon votre commune ?
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Nous assurons l'entretien d'adoucisseurs d'eau dans tout le département de la
+                Des professionnels assurent l'entretien d'adoucisseurs d'eau dans tout le département de la
                 Haute-Savoie. La dureté de l'eau varie selon les communes, ce qui influe sur la
                 fréquence des révisions recommandées :
               </p>
@@ -277,11 +277,11 @@ export default function EntretienPage() {
             Programmez l'entretien de votre adoucisseur
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Contactez-nous pour programmer l'entretien de votre adoucisseur d'eau en {departementConfig.departementName}. Nous
-            vous proposons un service professionnel adapté à vos besoins.
+            Demandez des devis gratuits pour l'entretien de votre adoucisseur d'eau en {departementConfig.departementName} :
+            votre demande est transmise à des professionnels de votre secteur.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="entretien" />
           </div>
         </div>
       </Section>
