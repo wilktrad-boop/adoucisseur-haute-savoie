@@ -201,6 +201,26 @@ export default async function VillePage({ params }: PageProps) {
             </section>
           )}
 
+          {ville.piscine && (
+            <section>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">
+                Et si vous avez une piscine à {ville.nom} ?
+              </h2>
+              <p className="text-gray-700">
+                {ville.piscine.avant}
+                <a
+                  href={ville.piscine.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="text-primary-600 hover:underline font-medium"
+                >
+                  {ville.piscine.ancre}
+                </a>
+                {ville.piscine.apres}
+              </p>
+            </section>
+          )}
+
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
               Avantages d'un système anti-calcaire à {ville.nom}

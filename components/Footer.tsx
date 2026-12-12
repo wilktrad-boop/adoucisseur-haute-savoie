@@ -162,16 +162,6 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://adoucisseur-france.eu/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-white transition"
-                  >
-                    Adoucisseur France
-                  </a>
-                </li>
-                <li>
-                  <a
                     href="https://adoucisseuretconfort.com/"
                     target="_blank"
                     rel="noopener noreferrer"

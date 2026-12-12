@@ -24,6 +24,7 @@ export interface Ville {
   dureteEau?: string; // Dureté de l'eau en TH (Titre Hydrotimétrique)
   image?: string; // Chemin vers l'image de la ville
   faq?: FAQItem[]; // FAQ spécifique à la ville
+  piscine?: { avant: string; ancre: string; url: string; apres: string }; // Encart piscine, avec un professionnel local
 }
 
 export const villes: Ville[] = [
@@ -102,6 +103,14 @@ export const villes: Ville[] = [
     caracteristiquesEau:
       "L'eau distribuée à Thonon-les-Bains provient principalement du lac Léman via les installations de traitement de la ville, complétées par des captages souterrains dans les formations calcaires du Chablais. La dureté oscille entre 25 et 35 TH selon les secteurs — Vongy et les zones périphériques raccordées aux nappes souterraines affichant les valeurs les plus élevées. À ces niveaux, le tartre s'accumule progressivement sur les résistances de chauffe-eau, les robinetteries et l'électroménager. La proximité du lac ne protège pas : les eaux superficielles comme souterraines du Chablais traversent des formations géologiques calcaires qui les minéralisent avant distribution. Un adoucisseur est recommandé dès 15 TH, seuil largement dépassé dans toute la commune.",
     dureteEau: "25-35 TH",
+    piscine: {
+      avant:
+        "Le calcaire ne s'arrête pas à la maison : avec une eau à 25-35 TH, il se dépose aussi sur la ligne d'eau, le liner et le filtre d'un bassin. Un adoucisseur domestique n'est pas prévu pour remplir une piscine, c'est le traitement du bassin qu'il faut ajuster. À quelques kilomètres, à Publier, le magasin ",
+      ancre: "Mon Espace Piscine",
+      url: "https://monespacepiscine.fr/",
+      apres:
+        " analyse gratuitement un échantillon de votre eau et conseille le traitement adapté.",
+    },
     referencesLocales: [
       "Installations dans les résidences proches du port de Thonon",
       "Entretien pour des maisons individuelles à Concise et Marlioz",
@@ -477,6 +486,14 @@ export const villes: Ville[] = [
     caracteristiquesEau:
       "Évian-les-Bains présente un paradoxe bien connu : la source Évian, exploitée par Danone, livre une eau de source particulièrement pure et douce — mais ce n'est pas l'eau qui coule dans les robinets des habitants. Le réseau public d'Évian est alimenté par des captages différents dans les Alpes du Chablais, dont la dureté oscille entre 22 et 30 TH. Les communes voisines comme Neuvecelle, Maxilly-sur-Léman et Lugrin présentent des valeurs similaires à légèrement supérieures. Les chauffe-eaux, lave-linges et robinetteries s'entartrent donc progressivement, comme dans toute la région du lac Léman.",
     dureteEau: "22-30 TH",
+    piscine: {
+      avant:
+        "Beaucoup de villas du bord du lac ont un bassin, rempli avec la même eau calcaire (22-30 TH) que celle du robinet. Le tartre y trouble l'eau et encrasse le filtre, et l'adoucisseur de la maison n'est pas dimensionné pour ce volume. Pour équilibrer l'eau, adressez-vous à un ",
+      ancre: "pisciniste à Publier, entre Évian et Thonon",
+      url: "https://monespacepiscine.fr/",
+      apres:
+        " : Mon Espace Piscine propose l'analyse de l'eau en magasin, l'entretien et l'hivernage, utile pour une résidence secondaire.",
+    },
     referencesLocales: [
       "Installations dans les hôtels et résidences thermales",
       "Pose pour des villas avec vue sur le lac Léman à Neuvecelle",
